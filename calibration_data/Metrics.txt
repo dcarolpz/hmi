@@ -1,0 +1,27 @@
+Sujeto de prueba	Frases		Teclado Circular			
+			Tiempo que tardó (segundos)	Gestos que realizó	Gestos que reconoció	Precisión
+1	Me siento bien		238	161	100	62,11%
+	Quiero agua		83	59	44	74,58%
+	Sí		59	47	26	55,32%
+	No		64	43	27	62,79%
+	Necesito ir al baño		264	177	115	64,97%
+	Promedio					63,95%
+2	Me siento bien		842	492	382	77,64%
+	Quiero agua		393	228	132	57,89%
+	Sí		99	52	28	53,85%
+	No		105	55	38	69,09%
+	Necesito ir al baño		627	331	210	63,44%
+	Promedio					64,38%
+3	Me siento bien		238	149	114	76,51%
+	Quiero agua		89	56	46	82,14%
+	Sí		31	24	21	87,50%
+	No		29	23	16	69,57%
+	Necesito ir al baño		230	159	104	65,41%
+	Promedio					76,23%
+4	Me siento bien		394	210	79	37,62%
+	Quiero agua		235	114	57	50,00%
+	Sí		64	44	23	52,27%
+	No		88	55	28	50,91%
+	Necesito ir al baño		593	327	107	32,72%
+	Promedio					44,70%
+Total 						62,32%
